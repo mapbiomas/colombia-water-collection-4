@@ -29,7 +29,7 @@ colombia-water-collection-4/
 
 The output names below are relative to the Collection 4 Earth Engine asset folder at `projects/mapbiomas-colombia/assets/WATER/COLLECTION-4`.
 
-| Script | Purpose |
+| Script | Description |
 | --- | --- |
 | [01. Training samples](./01-training.samples-4.js) | Uses historical monthly water maps to identify stable water and non-water pixels, samples Landsat mosaics by class, and exports the sample table to `TRAINING/SAMPLES`. |
 | [02. Monthly classification](./02-classifier-4.js) | Trains a Random Forest per month with the exported samples, flags water predictions within the historical urban footprint, and exports the results to `classification`. |
